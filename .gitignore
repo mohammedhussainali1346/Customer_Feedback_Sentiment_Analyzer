@@ -1,0 +1,16 @@
+# Virtual environment and Python cache
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+Untitled.ipynb
+
+# Streamlit local settings and generated inspection files
+.streamlit/secrets.toml
+*.inspect.ndjson
+
+# Operating-system files
+.DS_Store
+Thumbs.db
